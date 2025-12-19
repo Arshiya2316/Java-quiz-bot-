@@ -1,0 +1,5 @@
+{
+  "name": "JavaMaster Quiz Bot",
+  "description": "An intelligent, interactive Java quiz application that tests your Core Java knowledge with real-time feedback and detailed explanations using Gemini AI.",
+  "requestFramePermissions": []
+}
